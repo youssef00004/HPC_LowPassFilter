@@ -15,14 +15,16 @@ IMAGES_EXTRA=${IMAGES_EXTRA:-"lena.png lena_2048.png lena_4096.png"}
 EXE=""; [[ -f bin/lpf_seq.exe ]] && EXE=".exe"
 OUT=data/output/bench_tmp.bmp          # BMP: fastest to write; IO is not timed anyway
 CSV=results/results.csv
-mkdir -p results
+mkdir -p results data/output          # data/output is not in git
 
 echo "image,version,w,h,c,workers,ksize,run,total_ms,compute_ms" > "$CSV"
 
 record() {   # $1 = image, $2 = run, rest = command
     local img=$1 run=$2; shift 2
     local line
-    line=$("$@" | grep '^RESULT') || { echo "FAILED: $*" >&2; exit 1; }
+    local output
+    output=$("$@") || { echo "FAILED (exit code $?): $*" >&2; exit 1; }   # a failed run must stop the benchmark
+    line=$(grep '^RESULT' <<< "$output") || { echo "FAILED (no RESULT line): $*" >&2; exit 1; }
     # RESULT <version> <w> <h> <c> <workers> <total_ms> <compute_ms> <ksize>
     read -r _ ver w h c n tot comp k <<< "$line"
     echo "$img,$ver,$w,$h,$c,$n,$k,$run,$tot,$comp" >> "$CSV"

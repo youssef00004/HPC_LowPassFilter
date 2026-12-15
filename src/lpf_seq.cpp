@@ -1,5 +1,3 @@
-// lpf_seq.cpp - Sequential low pass filter (baseline), ksize x ksize averaging kernel.
-// Usage: lpf_seq <input> <output> [ksize=3]
 #include "common.h"
 #include <chrono>
 
@@ -9,22 +7,38 @@ int main(int argc, char** argv) {
         return 1;
     }
     int ksize;
-    if (!parseKsize(argc == 4 ? argv[3] : nullptr, &ksize)) return 1;
+    const char* ksizeArg = nullptr;
+    if (argc == 4) {
+        ksizeArg = argv[3];
+    }
+    if (!parseKsize(ksizeArg, &ksize)) {
+        return 1;
+    }
+    if (!checkOutputFormat(argv[2])) {
+        return 1;
+    }
     const int R = ksize / 2;
 
     int w, h, c;
     unsigned char* in = loadImage(argv[1], &w, &h, &c);
-    if (!in) return 1;
+    if (!in) {
+        return 1;
+    }
 
     const size_t rowBytes = (size_t)w * c;
     unsigned char* out = (unsigned char*)std::malloc(rowBytes * h);
-    std::vector<float> k = makeKernel(ksize);
+    if (!out) {
+        std::fprintf(stderr, "Error: out of memory (%zu bytes for the output image)\n", rowBytes * h);
+        stbi_image_free(in);
+        return 1;
+    }
+    std::vector<int> k = makeKernel(ksize);
     std::vector<const unsigned char*> rows(ksize);
 
     auto t0 = std::chrono::steady_clock::now();
     for (int y = 0; y < h; ++y) {
-        for (int ky = 0; ky < ksize; ++ky)                    // clamped rows = border replication
-            rows[ky] = in + (size_t)clampi(y + ky - R, 0, h - 1) * rowBytes;
+        for (int ky = 0; ky < ksize; ++ky)  {                 
+            rows[ky] = in + (size_t)clampi(y + ky - R, 0, h - 1) * rowBytes;}
         filterRow(rows.data(), out + (size_t)y * rowBytes, w, c, k.data(), ksize);
     }
     auto t1 = std::chrono::steady_clock::now();
@@ -36,5 +50,9 @@ int main(int argc, char** argv) {
 
     stbi_image_free(in);
     std::free(out);
-    return ok ? 0 : 1;
+    if (ok) {
+        return 0;
+    } else {
+        return 1;
+    }
 }

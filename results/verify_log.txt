@@ -9,7 +9,7 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == lena.png (512x512x4) kernel 3x3
    omp  1: identical
    omp  2: identical
@@ -21,7 +21,7 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == lena.png (512x512x4) kernel 5x5
    omp  1: identical
    omp  2: identical
@@ -33,7 +33,7 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == lena.png (512x512x4) kernel 7x7
    omp  1: identical
    omp  2: identical
@@ -45,7 +45,7 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == lena.png (512x512x4) kernel 15x15
    omp  1: identical
    omp  2: identical
@@ -57,7 +57,31 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
+== lena.png (512x512x4) kernel 23x23
+   omp  1: identical
+   omp  2: identical
+   omp  4: identical
+   omp  8: identical
+   omp 16: identical
+   mpi  1: identical
+   mpi  2: identical
+   mpi  4: identical
+   mpi  8: identical
+   mpi 16: identical
+   vs exact reference: max diff 0, 0 values differ
+== lena.png (512x512x4) kernel 31x31
+   omp  1: identical
+   omp  2: identical
+   omp  4: identical
+   omp  8: identical
+   omp 16: identical
+   mpi  1: identical
+   mpi  2: identical
+   mpi  4: identical
+   mpi  8: identical
+   mpi 16: identical
+   vs exact reference: max diff 0, 0 values differ
 == lena_1024.png (1024x1024x3) kernel 1x1
    omp  1: identical
    omp  2: identical
@@ -69,7 +93,7 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == lena_1024.png (1024x1024x3) kernel 3x3
    omp  1: identical
    omp  2: identical
@@ -81,7 +105,7 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == lena_1024.png (1024x1024x3) kernel 5x5
    omp  1: identical
    omp  2: identical
@@ -93,7 +117,7 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == lena_1024.png (1024x1024x3) kernel 7x7
    omp  1: identical
    omp  2: identical
@@ -105,7 +129,7 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == lena_1024.png (1024x1024x3) kernel 15x15
    omp  1: identical
    omp  2: identical
@@ -117,7 +141,7 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == lena_2048.png (2048x2048x3) kernel 1x1
    omp  1: identical
    omp  2: identical
@@ -129,7 +153,7 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == lena_2048.png (2048x2048x3) kernel 3x3
    omp  1: identical
    omp  2: identical
@@ -141,7 +165,7 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == lena_2048.png (2048x2048x3) kernel 5x5
    omp  1: identical
    omp  2: identical
@@ -153,7 +177,7 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == lena_2048.png (2048x2048x3) kernel 7x7
    omp  1: identical
    omp  2: identical
@@ -165,7 +189,7 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == lena_2048.png (2048x2048x3) kernel 15x15
    omp  1: identical
    omp  2: identical
@@ -177,7 +201,7 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == lena_4096.png (4096x4096x3) kernel 3x3
    omp  1: identical
    omp  2: identical
@@ -189,7 +213,7 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == lena_8192.png (8192x8192x3) kernel 3x3
    omp  1: identical
    omp  2: identical
@@ -201,7 +225,7 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == lena_gray.png (512x512x1) kernel 1x1
    omp  1: identical
    omp  2: identical
@@ -213,7 +237,7 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == lena_gray.png (512x512x1) kernel 3x3
    omp  1: identical
    omp  2: identical
@@ -225,7 +249,7 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == lena_gray.png (512x512x1) kernel 5x5
    omp  1: identical
    omp  2: identical
@@ -237,7 +261,7 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == lena_gray.png (512x512x1) kernel 7x7
    omp  1: identical
    omp  2: identical
@@ -249,7 +273,7 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == lena_gray.png (512x512x1) kernel 15x15
    omp  1: identical
    omp  2: identical
@@ -261,7 +285,31 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
+== lena_gray.png (512x512x1) kernel 23x23
+   omp  1: identical
+   omp  2: identical
+   omp  4: identical
+   omp  8: identical
+   omp 16: identical
+   mpi  1: identical
+   mpi  2: identical
+   mpi  4: identical
+   mpi  8: identical
+   mpi 16: identical
+   vs exact reference: max diff 0, 0 values differ
+== lena_gray.png (512x512x1) kernel 31x31
+   omp  1: identical
+   omp  2: identical
+   omp  4: identical
+   omp  8: identical
+   omp 16: identical
+   mpi  1: identical
+   mpi  2: identical
+   mpi  4: identical
+   mpi  8: identical
+   mpi 16: identical
+   vs exact reference: max diff 0, 0 values differ
 == lena_noisy.png (512x512x1) kernel 1x1
    omp  1: identical
    omp  2: identical
@@ -273,7 +321,7 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == lena_noisy.png (512x512x1) kernel 3x3
    omp  1: identical
    omp  2: identical
@@ -285,7 +333,7 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == lena_noisy.png (512x512x1) kernel 5x5
    omp  1: identical
    omp  2: identical
@@ -297,7 +345,7 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == lena_noisy.png (512x512x1) kernel 7x7
    omp  1: identical
    omp  2: identical
@@ -309,7 +357,7 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == lena_noisy.png (512x512x1) kernel 15x15
    omp  1: identical
    omp  2: identical
@@ -321,7 +369,31 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
+== lena_noisy.png (512x512x1) kernel 23x23
+   omp  1: identical
+   omp  2: identical
+   omp  4: identical
+   omp  8: identical
+   omp 16: identical
+   mpi  1: identical
+   mpi  2: identical
+   mpi  4: identical
+   mpi  8: identical
+   mpi 16: identical
+   vs exact reference: max diff 0, 0 values differ
+== lena_noisy.png (512x512x1) kernel 31x31
+   omp  1: identical
+   omp  2: identical
+   omp  4: identical
+   omp  8: identical
+   omp 16: identical
+   mpi  1: identical
+   mpi  2: identical
+   mpi  4: identical
+   mpi  8: identical
+   mpi 16: identical
+   vs exact reference: max diff 0, 0 values differ
 == lena_rgb.png (512x512x3) kernel 1x1
    omp  1: identical
    omp  2: identical
@@ -333,7 +405,7 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == lena_rgb.png (512x512x3) kernel 3x3
    omp  1: identical
    omp  2: identical
@@ -345,7 +417,7 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == lena_rgb.png (512x512x3) kernel 5x5
    omp  1: identical
    omp  2: identical
@@ -357,7 +429,7 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == lena_rgb.png (512x512x3) kernel 7x7
    omp  1: identical
    omp  2: identical
@@ -369,7 +441,7 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == lena_rgb.png (512x512x3) kernel 15x15
    omp  1: identical
    omp  2: identical
@@ -381,7 +453,31 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
+== lena_rgb.png (512x512x3) kernel 23x23
+   omp  1: identical
+   omp  2: identical
+   omp  4: identical
+   omp  8: identical
+   omp 16: identical
+   mpi  1: identical
+   mpi  2: identical
+   mpi  4: identical
+   mpi  8: identical
+   mpi 16: identical
+   vs exact reference: max diff 0, 0 values differ
+== lena_rgb.png (512x512x3) kernel 31x31
+   omp  1: identical
+   omp  2: identical
+   omp  4: identical
+   omp  8: identical
+   omp 16: identical
+   mpi  1: identical
+   mpi  2: identical
+   mpi  4: identical
+   mpi  8: identical
+   mpi 16: identical
+   vs exact reference: max diff 0, 0 values differ
 == odd_1001x777.png (1001x777x3) kernel 1x1
    omp  1: identical
    omp  2: identical
@@ -393,7 +489,7 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == odd_1001x777.png (1001x777x3) kernel 3x3
    omp  1: identical
    omp  2: identical
@@ -405,7 +501,7 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == odd_1001x777.png (1001x777x3) kernel 5x5
    omp  1: identical
    omp  2: identical
@@ -417,7 +513,7 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == odd_1001x777.png (1001x777x3) kernel 7x7
    omp  1: identical
    omp  2: identical
@@ -429,7 +525,7 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == odd_1001x777.png (1001x777x3) kernel 15x15
    omp  1: identical
    omp  2: identical
@@ -441,7 +537,31 @@
    mpi  4: identical
    mpi  8: identical
    mpi 16: identical
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
+== odd_1001x777.png (1001x777x3) kernel 23x23
+   omp  1: identical
+   omp  2: identical
+   omp  4: identical
+   omp  8: identical
+   omp 16: identical
+   mpi  1: identical
+   mpi  2: identical
+   mpi  4: identical
+   mpi  8: identical
+   mpi 16: identical
+   vs exact reference: max diff 0, 0 values differ
+== odd_1001x777.png (1001x777x3) kernel 31x31
+   omp  1: identical
+   omp  2: identical
+   omp  4: identical
+   omp  8: identical
+   omp 16: identical
+   mpi  1: identical
+   mpi  2: identical
+   mpi  4: identical
+   mpi  8: identical
+   mpi 16: identical
+   vs exact reference: max diff 0, 0 values differ
 == tiny_7x5.png (7x5x3) kernel 1x1
    omp  1: identical
    omp  2: identical
@@ -453,7 +573,7 @@
    mpi  4: identical
    mpi  8: refused as expected
    mpi 16: refused as expected
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == tiny_7x5.png (7x5x3) kernel 3x3
    omp  1: identical
    omp  2: identical
@@ -465,7 +585,7 @@
    mpi  4: identical
    mpi  8: refused as expected
    mpi 16: refused as expected
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == tiny_7x5.png (7x5x3) kernel 5x5
    omp  1: identical
    omp  2: identical
@@ -477,7 +597,7 @@
    mpi  4: refused as expected
    mpi  8: refused as expected
    mpi 16: refused as expected
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == tiny_7x5.png (7x5x3) kernel 7x7
    omp  1: identical
    omp  2: identical
@@ -489,26 +609,52 @@
    mpi  4: refused as expected
    mpi  8: refused as expected
    mpi 16: refused as expected
-   vs scipy reference: max diff 0, 0 values differ
+   vs exact reference: max diff 0, 0 values differ
 == tiny_7x5.png (7x5x3) kernel 15x15
    omp  1: identical
    omp  2: identical
    omp  4: identical
    omp  8: identical
    omp 16: identical
-   mpi  1: refused as expected
+   mpi  1: identical
    mpi  2: refused as expected
    mpi  4: refused as expected
    mpi  8: refused as expected
    mpi 16: refused as expected
-   vs scipy reference: max diff 0, 0 values differ
-| Image | Size | Ch | Kernel | Runs compared | All identical to seq | Max diff vs scipy ref | Values differing from ref | Notes |
+   vs exact reference: max diff 0, 0 values differ
+== tiny_7x5.png (7x5x3) kernel 23x23
+   omp  1: identical
+   omp  2: identical
+   omp  4: identical
+   omp  8: identical
+   omp 16: identical
+   mpi  1: identical
+   mpi  2: refused as expected
+   mpi  4: refused as expected
+   mpi  8: refused as expected
+   mpi 16: refused as expected
+   vs exact reference: max diff 0, 0 values differ
+== tiny_7x5.png (7x5x3) kernel 31x31
+   omp  1: identical
+   omp  2: identical
+   omp  4: identical
+   omp  8: identical
+   omp 16: identical
+   mpi  1: identical
+   mpi  2: refused as expected
+   mpi  4: refused as expected
+   mpi  8: refused as expected
+   mpi 16: refused as expected
+   vs exact reference: max diff 0, 0 values differ
+| Image | Size | Ch | Kernel | Runs compared | All identical to seq | Max diff vs exact ref | Values differing from ref | Notes |
 |---|---|---|---|---|---|---|---|---|
 | lena.png | 512x512 | 4 | 1x1 | 11 | yes | 0 | 0 of 1048576 |  |
 | lena.png | 512x512 | 4 | 3x3 | 11 | yes | 0 | 0 of 1048576 |  |
 | lena.png | 512x512 | 4 | 5x5 | 11 | yes | 0 | 0 of 1048576 |  |
 | lena.png | 512x512 | 4 | 7x7 | 11 | yes | 0 | 0 of 1048576 |  |
 | lena.png | 512x512 | 4 | 15x15 | 11 | yes | 0 | 0 of 1048576 |  |
+| lena.png | 512x512 | 4 | 23x23 | 11 | yes | 0 | 0 of 1048576 |  |
+| lena.png | 512x512 | 4 | 31x31 | 11 | yes | 0 | 0 of 1048576 |  |
 | lena_1024.png | 1024x1024 | 3 | 1x1 | 11 | yes | 0 | 0 of 3145728 |  |
 | lena_1024.png | 1024x1024 | 3 | 3x3 | 11 | yes | 0 | 0 of 3145728 |  |
 | lena_1024.png | 1024x1024 | 3 | 5x5 | 11 | yes | 0 | 0 of 3145728 |  |
@@ -526,24 +672,34 @@
 | lena_gray.png | 512x512 | 1 | 5x5 | 11 | yes | 0 | 0 of 262144 |  |
 | lena_gray.png | 512x512 | 1 | 7x7 | 11 | yes | 0 | 0 of 262144 |  |
 | lena_gray.png | 512x512 | 1 | 15x15 | 11 | yes | 0 | 0 of 262144 |  |
+| lena_gray.png | 512x512 | 1 | 23x23 | 11 | yes | 0 | 0 of 262144 |  |
+| lena_gray.png | 512x512 | 1 | 31x31 | 11 | yes | 0 | 0 of 262144 |  |
 | lena_noisy.png | 512x512 | 1 | 1x1 | 11 | yes | 0 | 0 of 262144 |  |
 | lena_noisy.png | 512x512 | 1 | 3x3 | 11 | yes | 0 | 0 of 262144 |  |
 | lena_noisy.png | 512x512 | 1 | 5x5 | 11 | yes | 0 | 0 of 262144 |  |
 | lena_noisy.png | 512x512 | 1 | 7x7 | 11 | yes | 0 | 0 of 262144 |  |
 | lena_noisy.png | 512x512 | 1 | 15x15 | 11 | yes | 0 | 0 of 262144 |  |
+| lena_noisy.png | 512x512 | 1 | 23x23 | 11 | yes | 0 | 0 of 262144 |  |
+| lena_noisy.png | 512x512 | 1 | 31x31 | 11 | yes | 0 | 0 of 262144 |  |
 | lena_rgb.png | 512x512 | 3 | 1x1 | 11 | yes | 0 | 0 of 786432 |  |
 | lena_rgb.png | 512x512 | 3 | 3x3 | 11 | yes | 0 | 0 of 786432 |  |
 | lena_rgb.png | 512x512 | 3 | 5x5 | 11 | yes | 0 | 0 of 786432 |  |
 | lena_rgb.png | 512x512 | 3 | 7x7 | 11 | yes | 0 | 0 of 786432 |  |
 | lena_rgb.png | 512x512 | 3 | 15x15 | 11 | yes | 0 | 0 of 786432 |  |
+| lena_rgb.png | 512x512 | 3 | 23x23 | 11 | yes | 0 | 0 of 786432 |  |
+| lena_rgb.png | 512x512 | 3 | 31x31 | 11 | yes | 0 | 0 of 786432 |  |
 | odd_1001x777.png | 1001x777 | 3 | 1x1 | 11 | yes | 0 | 0 of 2333331 |  |
 | odd_1001x777.png | 1001x777 | 3 | 3x3 | 11 | yes | 0 | 0 of 2333331 |  |
 | odd_1001x777.png | 1001x777 | 3 | 5x5 | 11 | yes | 0 | 0 of 2333331 |  |
 | odd_1001x777.png | 1001x777 | 3 | 7x7 | 11 | yes | 0 | 0 of 2333331 |  |
 | odd_1001x777.png | 1001x777 | 3 | 15x15 | 11 | yes | 0 | 0 of 2333331 |  |
+| odd_1001x777.png | 1001x777 | 3 | 23x23 | 11 | yes | 0 | 0 of 2333331 |  |
+| odd_1001x777.png | 1001x777 | 3 | 31x31 | 11 | yes | 0 | 0 of 2333331 |  |
 | tiny_7x5.png | 7x5 | 3 | 1x1 | 9 | yes | 0 | 0 of 105 | MPI -n 8, 16 refused as expected (h=5, needs >= 1 rows/rank) |
 | tiny_7x5.png | 7x5 | 3 | 3x3 | 9 | yes | 0 | 0 of 105 | MPI -n 8, 16 refused as expected (h=5, needs >= 1 rows/rank) |
 | tiny_7x5.png | 7x5 | 3 | 5x5 | 8 | yes | 0 | 0 of 105 | MPI -n 4, 8, 16 refused as expected (h=5, needs >= 2 rows/rank) |
 | tiny_7x5.png | 7x5 | 3 | 7x7 | 7 | yes | 0 | 0 of 105 | MPI -n 2, 4, 8, 16 refused as expected (h=5, needs >= 3 rows/rank) |
-| tiny_7x5.png | 7x5 | 3 | 15x15 | 6 | yes | 0 | 0 of 105 | MPI -n 1, 2, 4, 8, 16 refused as expected (h=5, needs >= 7 rows/rank) |
+| tiny_7x5.png | 7x5 | 3 | 15x15 | 7 | yes | 0 | 0 of 105 | MPI -n 2, 4, 8, 16 refused as expected (h=5, needs >= 7 rows/rank) |
+| tiny_7x5.png | 7x5 | 3 | 23x23 | 7 | yes | 0 | 0 of 105 | MPI -n 2, 4, 8, 16 refused as expected (h=5, needs >= 11 rows/rank) |
+| tiny_7x5.png | 7x5 | 3 | 31x31 | 7 | yes | 0 | 0 of 105 | MPI -n 2, 4, 8, 16 refused as expected (h=5, needs >= 15 rows/rank) |
 OVERALL: PASS

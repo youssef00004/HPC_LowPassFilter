@@ -5,7 +5,6 @@ Outputs:
   results/chart1_time_vs_workers.png, chart2_speedup.png,
   results/chart3_time_vs_size.png,   chart4_speedup_by_size.png        (3x3 kernel)
   results/chart5_speedup_by_ksize.png, chart6_time_vs_ksize.png          (bonus: kernel sizes)
-  results/fixed_vs_dynamic.md  3x3 timings: fixed-KSIZE build (baseline) vs run-time ksize build
 Usage: python scripts/plot.py
 """
 import os
@@ -30,7 +29,7 @@ plt.rcParams.update({
 })
 
 raw = pd.read_csv(os.path.join(RES, "results.csv"))
-if "ksize" not in raw:                       # results from the fixed-3x3 version
+if "ksize" not in raw:
     raw["ksize"] = 3
 
 
@@ -249,22 +248,4 @@ if ks_imgs:
     fig.tight_layout()
     fig.savefig(os.path.join(RES, "chart6_time_vs_ksize.png"))
 
-# ---- Fixed KSIZE=3 build (baseline) vs run-time ksize build, 3x3 kernel ----
-base_csv = os.path.join(RES, "fixed3x3_baseline", "results.csv")
-if os.path.exists(base_csv):
-    b = pd.read_csv(base_csv)
-    b["ksize"] = 3
-    mb = medians(b)
-    key = ["image", "version", "workers"]
-    j = mb[key + ["pixels", "total_ms"]].merge(med[key + ["total_ms"]], on=key, suffixes=("_fixed", "_dyn"))
-    j = j.sort_values(["pixels", "image", "version", "workers"])
-    out = ["3x3 kernel, median ms (total time). 'fixed' = compile-time KSIZE build (results/fixed3x3_baseline/), "
-           "'dynamic' = run-time ksize build. Ratio > 1 means the dynamic build is slower.", "",
-           "| Image | Version | Workers | Fixed ms | Dynamic ms | Dynamic / fixed |", "|---|---|---|---|---|---|"]
-    for _, q in j.iterrows():
-        out.append(f"| {q.image} | {q.version} | {q.workers} | {q.total_ms_fixed:.3f} | {q.total_ms_dyn:.3f} | "
-                   f"{q.total_ms_dyn / q.total_ms_fixed:.2f} |")
-    with open(os.path.join(RES, "fixed_vs_dynamic.md"), "w") as f:
-        f.write("\n".join(out) + "\n")
-
-print("Wrote results_median.csv, tables.md, fixed_vs_dynamic.md and charts to", os.path.abspath(RES))
+print("Wrote results_median.csv, tables.md and charts to", os.path.abspath(RES))
